@@ -7,6 +7,7 @@ import BindClass from './components/BindClass.vue'
 import BindStyle from './components/BindStyle.vue'
 import Conditional from './components/Conditional.vue'
 import Array from './components/Array.vue'
+import PiniaApiExample from './components/PiniaApiExample.vue'
 </script>
 
 <template>
@@ -28,6 +29,10 @@ import Array from './components/Array.vue'
   <section id="grid-3">
     <Conditional />
     <Array />
+  </section>
+
+  <section>
+    <PiniaApiExample />
   </section>
 </template>
 
